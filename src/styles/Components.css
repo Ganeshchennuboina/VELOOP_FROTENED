@@ -1,0 +1,162 @@
+.button-component {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 12px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: transform 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+.button-component:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.button-component:disabled {
+  cursor: default;
+}
+
+.button-component--primary {
+  color: #fff;
+  background: var(--primary);
+  box-shadow: 0 9px 18px rgba(90, 85, 223, 0.22);
+}
+
+.button-component--secondary {
+  border: 1px solid var(--line);
+  color: var(--ink);
+  background: var(--surface);
+}
+
+.button-component--compact {
+  min-height: 36px;
+  padding: 0 13px;
+  color: #fff;
+  background: var(--primary);
+  font-size: 0.72rem;
+}
+
+.button-component--success {
+  min-height: 36px;
+  padding: 0 13px;
+  color: #28735c;
+  background: #e9f8f3;
+  font-size: 0.72rem;
+}
+
+.button-component--login {
+  width: 100%;
+  min-height: 54px;
+  color: #fff;
+  background: linear-gradient(135deg, #5a55df, #4a44c7);
+  box-shadow: 0 12px 24px rgba(90, 85, 223, 0.24);
+}
+
+.progress-component {
+  margin-top: 26px;
+}
+
+.progress-component .progress-copy {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 11px;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.progress-component .progress-copy p {
+  margin: 0;
+}
+
+.progress-component .progress-copy strong {
+  color: var(--ink);
+}
+
+.progress-component .progress-labels {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 9px;
+  color: #8a94aa;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.progress-fill {
+  transition: width 650ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.activity-item {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+}
+
+.activity-item-meta {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.activity-item-meta time {
+  color: #8a94aa;
+  font-size: 0.74rem;
+}
+
+.activity-points {
+  color: #28735c;
+  font-size: 0.74rem;
+  font-weight: 750;
+}
+
+.status-badge {
+  padding: 5px 8px;
+  border-radius: 999px;
+  color: #504bbd;
+  background: #f3f2ff;
+  font-size: 0.68rem;
+  font-weight: 750;
+}
+
+.status-badge--reward {
+  color: #9d6413;
+  background: #fff4d7;
+}
+
+.status-badge--bonus {
+  color: #28735c;
+  background: #e9f8f3;
+}
+
+.status-badge--viewed {
+  color: #3973c9;
+  background: #e6f0ff;
+}
+
+@media (max-width: 560px) {
+  .activity-item {
+    grid-template-columns: auto 1fr;
+  }
+
+  .activity-item-meta {
+    grid-column: 2;
+    justify-content: flex-start;
+  }
+
+  .progress-component .progress-labels {
+    flex-direction: column;
+    gap: 4px;
+  }
+}

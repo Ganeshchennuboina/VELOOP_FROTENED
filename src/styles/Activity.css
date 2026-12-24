@@ -1,0 +1,17 @@
+.activity-controls {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.72fr) 1.28fr;
+  gap: 14px;
+  margin: 24px 0 18px;
+}
+
+.activity-toggle {
+  display: flex;
+  margin: 18px auto 0;
+}
+
+@media (max-width: 820px) {
+  .activity-controls {
+    grid-template-columns: 1fr;
+  }
+}

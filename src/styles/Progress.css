@@ -1,0 +1,74 @@
+.progress-section {
+  overflow: hidden;
+}
+
+.milestone-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.milestone-list > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  color: var(--muted);
+  background: #f8f9fc;
+}
+
+.milestone-list > div.is-reached {
+  border-color: #b9dfd1;
+  color: #28735c;
+  background: #e9f8f3;
+}
+
+.milestone-list span {
+  display: grid;
+  width: 26px;
+  height: 26px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  background: #fff;
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+
+.milestone-list p {
+  margin: 0;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.congratulations-message {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  padding: 13px 14px;
+  border: 1px solid #dedcf9;
+  border-radius: 12px;
+  color: #504bbd;
+  background: #f6f5ff;
+}
+
+.congratulations-message p {
+  margin: 0;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+@media (max-width: 560px) {
+  .milestone-list {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+:root[data-theme="dark"] .milestone-list > div,
+:root[data-theme="dark"] .congratulations-message {
+  background: #292f45;
+}

@@ -1,0 +1,247 @@
+.section-description {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+
+.points-balance {
+  display: grid;
+  gap: 3px;
+  flex-shrink: 0;
+  padding: 12px 14px;
+  border: 1px solid #dedcf9;
+  border-radius: 12px;
+  background: #f6f5ff;
+  text-align: right;
+}
+
+.points-balance span {
+  color: var(--muted);
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.points-balance strong {
+  color: #504bbd;
+  font-size: 1.05rem;
+}
+
+.reward-controls {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.72fr) 1.28fr;
+  gap: 14px;
+  margin: 24px 0 18px;
+}
+
+.reward-search,
+.activity-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.reward-search svg,
+.activity-search svg {
+  position: absolute;
+  left: 13px;
+  color: #8d96ab;
+  pointer-events: none;
+}
+
+.reward-search input,
+.activity-search input {
+  width: 100%;
+  min-height: 42px;
+  padding: 0 14px 0 42px;
+  border: 1px solid #dfe3ed;
+  border-radius: 11px;
+  color: var(--ink);
+  background: #fafbfe;
+  font: inherit;
+  font-size: 0.82rem;
+  outline: none;
+}
+
+.reward-search input:focus,
+.activity-search input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(90, 85, 223, 0.1);
+}
+
+.category-tabs,
+.activity-status-tabs {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding: 3px;
+  border-radius: 11px;
+  background: #f2f4f8;
+  scrollbar-width: none;
+}
+
+.category-tabs::-webkit-scrollbar,
+.activity-status-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.category-tabs button,
+.activity-status-tabs button {
+  flex: 1 0 auto;
+  min-height: 36px;
+  padding: 0 13px;
+  border: 0;
+  border-radius: 8px;
+  color: var(--muted);
+  background: transparent;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.category-tabs button.is-active,
+.activity-status-tabs button.is-active {
+  color: var(--primary);
+  background: #fff;
+  box-shadow: 0 2px 7px rgba(39, 49, 90, 0.08);
+}
+
+.reward-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.reward-card {
+  display: grid;
+  grid-template-columns: 112px 1fr;
+  gap: 14px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: #fbfbfd;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.reward-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(39, 49, 90, 0.08);
+}
+
+.reward-card-image {
+  width: 112px;
+  height: 96px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.reward-card-content {
+  align-self: center;
+}
+
+.reward-card-content h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.reward-card-content p {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 0.76rem;
+  line-height: 1.5;
+}
+
+.reward-card-footer {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.reward-card-footer strong {
+  font-size: 0.84rem;
+}
+
+.reward-card-footer strong span {
+  color: var(--muted);
+  font-size: 0.68rem;
+}
+
+.empty-state {
+  padding: 28px;
+  border: 1px dashed #d9dde8;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.empty-state h3 {
+  margin: 0;
+}
+
+.empty-state p {
+  margin: 8px 0 0;
+  color: var(--muted);
+}
+
+.reward-message {
+  margin: 16px 0 0;
+  padding: 11px 13px;
+  border-radius: 11px;
+  color: var(--muted);
+  background: #f6f6fc;
+  font-size: 0.76rem;
+  text-align: center;
+}
+
+@media (max-width: 820px) {
+  .reward-controls {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .reward-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reward-card {
+    grid-template-columns: 82px 1fr;
+  }
+
+  .reward-card-image {
+    width: 82px;
+    height: 82px;
+  }
+
+  .points-balance {
+    width: 100%;
+    text-align: left;
+  }
+}
+
+:root[data-theme="dark"] .reward-card,
+:root[data-theme="dark"] .empty-state,
+:root[data-theme="dark"] .reward-message,
+:root[data-theme="dark"] .points-balance {
+  background: #292f45;
+}
+
+:root[data-theme="dark"] .category-tabs,
+:root[data-theme="dark"] .activity-status-tabs {
+  background: #292f45;
+}
+
+:root[data-theme="dark"] .category-tabs button.is-active,
+:root[data-theme="dark"] .activity-status-tabs button.is-active {
+  background: #20263a;
+}
+
+:root[data-theme="dark"] .reward-search input,
+:root[data-theme="dark"] .activity-search input {
+  color: var(--ink);
+  background: #191f31;
+  border-color: var(--line);
+}
